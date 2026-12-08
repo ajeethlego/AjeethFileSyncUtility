@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>FileSyncUtility</AssemblyName>
+    <RootNamespace>FileSyncUtility</RootNamespace>
+    <AssemblyTitle>Ajeeth's File Sync Utility</AssemblyTitle>
+    <Product>Ajeeth's File Sync Utility</Product>
+    <Version>1.0.0</Version>
+  </PropertyGroup>
+</Project>
